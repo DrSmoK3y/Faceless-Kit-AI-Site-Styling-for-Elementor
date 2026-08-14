@@ -138,4 +138,4 @@ Yes — kits are applied to Elementor's Default Kit (Global Colors & Typography)
 
 GPL-2.0+ — free to use, modify and distribute.
 
-*Elementor AI Kit Composer is an independent project and is not affiliated with, endorsed by, or sponsored by Elementor Ltd. or OpenRouter.*
+*Faceless Kit is an independent project and is not affiliated with, endorsed by, or sponsored by Elementor Ltd. or OpenRouter.*
