@@ -10,7 +10,7 @@ Compose accessible, mathematically balanced color palettes, typography pairings 
 
 ## ✨ Why This Plugin?
 
-Building a consistent, accessible brand theme in Elementor usually means hours of manual tweaking in the Site Settings — colors, fonts, buttons, contrast checks. **Elementor AI Kit Composer** automates the entire workflow:
+Building a consistent, accessible brand theme in Elementor usually means hours of manual tweaking in the Site Settings — colors, fonts, buttons, contrast checks. **Faceless Kit** automates the entire workflow:
 
 1. **Describe** your brand (industry, vibe, tone) — or pick a curated preset.
 2. **Generate** a complete Design Blueprint (palette + typography + buttons + viewports).
